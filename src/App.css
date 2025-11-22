@@ -1,0 +1,191 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(180deg, #fff4e6, #e8faff);
+  display: flex;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.container {
+  max-width: 960px;
+  width: 100%;
+  background-color: #ffffffcc;
+  backdrop-filter: blur(10px);
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 4px 25px rgba(255, 204, 0, 0.3);
+}
+
+h1 {
+  text-align: center;
+  color: #ff9800;
+  margin-bottom: 0.5rem;
+}
+
+.motivasi {
+  text-align: center;
+  color: #0077cc;
+  font-style: italic;
+  margin-bottom: 2rem;
+}
+
+.header-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+  gap: 1rem;
+}
+
+.input-search {
+  flex: 1;
+  padding: 0.6rem 1rem;
+  border-radius: 10px;
+  border: 2px solid #ffc107;
+  background: #fffceb;
+  color: #333;
+  font-size: 1rem;
+}
+
+.btn-tambah {
+  background: #ffcc00;
+  color: #333;
+  font-weight: bold;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-tambah:hover {
+  background: #ffd633;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+th {
+  background: #ffcc80;
+  color: #333;
+  padding: 0.75rem;
+}
+
+td {
+  padding: 0.75rem;
+  border-bottom: 1px solid #eee;
+  text-align: center;
+}
+
+tr:hover {
+  background-color: #fffde7;
+}
+
+.actions button {
+  margin: 0 0.3rem;
+  padding: 0.4rem 0.8rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-edit {
+  background: #4fc3f7;
+  color: #fff;
+}
+
+.btn-hapus {
+  background: #f44336;
+  color: #fff;
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.modal {
+  background: #fffaf0;
+  color: #333;
+  padding: 2rem;
+  border-radius: 15px;
+  width: 400px;
+  max-width: 95%;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  animation: popIn 0.3s ease-out;
+}
+
+.modal h2 {
+  text-align: center;
+  color: #ff9800;
+}
+
+.modal input,
+.modal textarea {
+  width: 100%;
+  padding: 0.7rem;
+  border-radius: 8px;
+  border: 2px solid #ffd54f;
+  background: #fff;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1rem;
+}
+
+.modal-actions button {
+  flex: 1;
+  margin: 0 0.5rem;
+  padding: 0.7rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.modal-actions button[type="submit"] {
+  background: #4caf50;
+  color: #fff;
+}
+
+.btn-batal {
+  background: #9e9e9e;
+  color: #fff;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes popIn {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
